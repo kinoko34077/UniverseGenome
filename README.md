@@ -189,9 +189,13 @@ current `main`; the earlier invalidated PASS remains historical evidence only. T
 measurement remains baseline 0 / trained 0 with no learning claim. See the
 [Phase 6+ handoff](docs/PHASE6_HANDOFF.md) for the bounded next-phase contract.
 
-### Post-Phase G Outer-first research (2026-10-17)
+### Current Outer-first L3 source gate (updated 2026-12-06)
 
-The terminal #159 `CHANGE_PATH` and #167 `HOLD-UNRESOLVED` results remain historical and unchanged. A later, separately scoped Outer-first L3 lane is tracked by [#363](https://github.com/kinoko34077/UniverseGenome/issues/363), with source work under [#386](https://github.com/kinoko34077/UniverseGenome/issues/386) and [#388](https://github.com/kinoko34077/UniverseGenome/issues/388). O1 and O2-1/O2-2/O2-3 are accepted as source-only slices on main `e4cd5072e06236b6eed5a68fad18c0b1ae501f86`; post-main CI #38950900042 succeeded. O2-3 is synthetic-only and does not authenticate real evidence or establish a winning physical candidate. The next design/source gate is [#393](https://github.com/kinoko34077/UniverseGenome/issues/393), for pre-outcome h0-only cohort manifests and bounded evaluation design. It does not authorize a new physical run, held-out validation, Phase H/R3, production-profile change, or a learning claim.
+The terminal #159 `CHANGE_PATH` and #167 `HOLD-UNRESOLVED` outcomes remain historical. The separate Outer-first L3 lane is owned by [#363](https://github.com/kinoko34077/UniverseGenome/issues/363), with source work under [#386](https://github.com/kinoko34077/UniverseGenome/issues/386) and [#388](https://github.com/kinoko34077/UniverseGenome/issues/388). O1 and O2-1/O2-2/O2-3 were accepted as source-only slices at main `e4cd5072e06236b6eed5a68fad18c0b1ae501f86`; post-main CI [#38950900042](https://github.com/kinoko34077/UniverseGenome/actions/runs/38950900042) succeeded. O2-3 remains synthetic-only.
+
+O3-A was later accepted as an **unpopulated, source-only** cohort/exposure-exclusion contract through [PR #396](https://github.com/kinoko34077/UniverseGenome/pull/396), merged at `245bd1210af4e0704e3ae1650271f0cabd6abf27`; its exact post-main CI [#39237835288](https://github.com/kinoko34077/UniverseGenome/actions/runs/39237835288) succeeded. This did not authenticate native h0/event provenance, select a real cohort, or prove a physical winner. Current main `afd6d9d2c9cee504385cf3eac9b0c9ae352938af` later added only the shared `.editorconfig` and `.gitattributes` via devflow #1090.
+
+The first unfinished gate remains [#393 O3-B](https://github.com/kinoko34077/UniverseGenome/issues/393): source-backed attestation of genuine native h0/event/epoch/exposure provenance. O3-C's bounded evaluator follows separately. No physical run, held-out validation, Phase H/R3, production-profile change, or learning claim is accepted by these source-only gates. See [the detailed roadmap state](docs/ROADMAP.md).
 
 ## Canonical entry points
 
