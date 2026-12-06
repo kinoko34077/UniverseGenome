@@ -5,7 +5,7 @@
 Phase 0 through Phase 5 are readiness-accepted on `main`. Current State
 reconciliation #66, Phase 5 remediation #65, GUI/search integration #63, and
 post-v0.1 residual reconciliation #61 are complete; readiness rerun #60 passed.
-Phase 6 roadmap #78 is active. P6.1 multiple independent byte mappings are
+The earlier Phase 6 roadmap #78 records the bounded sequence. P6.1 multiple independent byte mappings are
 accepted through #79 / PR #80, P6.2 temporal sequence discrimination through
 #82 / PR #83, P6.3 multi-event output timing through #85 / PR #86, P6.4
 forgetting/relearning retention through #88 / PR #89, P6.5 controlled
@@ -193,6 +193,16 @@ cross-phase GUI/authoritative-search remediation #63 is complete via PR #73.
 Earlier implementation/remediation history: #24 / PR #25, #30 / PR #34,
 #36 / PR #39, #37 / PR #40, #38 / PR #41, #44 / PR #50, #56 / PR #57.
 
+
+### Current Outer-first L3 source gate (updated 2026-12-06)
+
+The terminal #159 `CHANGE_PATH` and #167 `HOLD-UNRESOLVED` outcomes remain historical. The later, separate Outer-first L3 lane is owned by [#363](https://github.com/kinoko34077/UniverseGenome/issues/363); implementation/source owners include [#386](https://github.com/kinoko34077/UniverseGenome/issues/386) and [#388](https://github.com/kinoko34077/UniverseGenome/issues/388).
+
+**Accepted source-only gates:** O1 and O2-1/O2-2/O2-3 were accepted at main `e4cd5072e06236b6eed5a68fad18c0b1ae501f86`, with post-main CI [#38950900042](https://github.com/kinoko34077/UniverseGenome/actions/runs/38950900042) successful. O2-3 is synthetic-only and does not authenticate native evidence or establish a physical winner. O3-A's unpopulated h0-only cohort/exposure-exclusion contract was later accepted through [PR #396](https://github.com/kinoko34077/UniverseGenome/pull/396), merged at `245bd1210af4e0704e3ae1650271f0cabd6abf27`, with exact post-main CI [#39237835288](https://github.com/kinoko34077/UniverseGenome/actions/runs/39237835288) successful.
+
+**Current main:** `afd6d9d2c9cee504385cf3eac9b0c9ae352938af`. Its later devflow #1090 commit adds only shared `.editorconfig` and `.gitattributes`; it does not change the research gate.
+
+**First unfinished:** [#393 O3-B](https://github.com/kinoko34077/UniverseGenome/issues/393), genuine native h0/event/epoch/exposure source-provenance attestation; O3-C bounded evaluator follows as a separate gate. O3-A is unpopulated and does not authenticate real evidence or select seeds/cases. No physical run, held-out validation, Phase H/R3, production-profile change, or learning claim is accepted or authorized by these source-only results.
 ## Phase 6+ — Capability ladder (#78)
 
 P6.1 multiple independent byte mappings is implemented/accepted through #79 /
