@@ -13,7 +13,7 @@ class SourceBlobLockTests(unittest.TestCase):
     def test_pr_effective_tree_is_frozen(self):
         result=GUARD.verify_locked_tree("HEAD")
         self.assertEqual(result["status"],"SOURCE_BLOB_LOCK_MATCH")
-        self.assertEqual(result["locked_file_count"],143)  # previous 141 plus two reviewed O3-A source blobs
+        self.assertEqual(result["locked_file_count"],144)  # previous 143 plus one reviewed O3-B source blob
         self.assertFalse(result["scientific_experiment_executed"])
 
     def test_outer_research_added_blobs_are_also_strictly_reviewed(self):
@@ -38,6 +38,9 @@ class SourceBlobLockTests(unittest.TestCase):
         )
         new["research/outer_l3_h0_cohort_protocol_393.json"] = (
             "f5835bd2ea9a5ccf9ab713f6a62728c2f8b05742"
+        )
+        new["research/outer_l3_h0_original_readback_393.py"] = (
+            "760f8c444dffd349c036aadc87550fb3dafbdc2e"
         )
         for path,sha in new.items():
             self.assertEqual(lock["blobs"][path],sha)
